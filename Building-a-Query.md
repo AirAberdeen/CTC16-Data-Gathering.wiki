@@ -73,7 +73,7 @@ If you want **samples** spaced at a give time period (minutes) use:
 
 `server_address/api/v2/?lat=___&lon=___&start_time___&end_time=___&radius=____&smoothing=____&samples=___`
 
-_If **samples** is specified without a **smoothing**  then it is assumed to equal samples
+_If **samples** is specified without a specified **smoothing** then it is assumed to equal the sample period_
 
 `server_address/api/v2/?location_id=___&start_time=___&end_time=___&samples=10` => `server_address/api/v2/?location_id=___&start_time=___&end_time=___&smoothing=10&samples=10`
 
