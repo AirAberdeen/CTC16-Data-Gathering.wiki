@@ -23,7 +23,7 @@ This is a sense check of the query received by the server.
       "end_time":,
       "period":,
       "smoothing":,
-      "space":
+      "samples":
    },
 }
 ```
