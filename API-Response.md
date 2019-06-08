@@ -8,6 +8,7 @@ All queries will be responded to in the same format as follows:
    "data":{}
 }
 ```
+Each of these is expanded below.
 
 # Query
 This is a sense check of the query received by the server.
@@ -29,6 +30,7 @@ This is a sense check of the query received by the server.
 
 # Errors
 This will be blank if there are no errors. If one or more error are detected they will be here:
+
 ```JSON
 {
    "errors":[
@@ -40,7 +42,7 @@ This will be blank if there are no errors. If one or more error are detected the
 
 # Info
 
-Info is used to display data about the sensor(s) used for the data
+Info is used to display data about the sensor(s) used for the data.
 
 ```JSON
 {
@@ -85,3 +87,33 @@ Info is used to display data about the sensor(s) used for the data
    ]
 }
 ```
+
+# Data
+
+Data is split into headers and results. The headers are in an ordered list in the same order as the data. 
+
+Results are listed in order most recent first (at top).
+
+```JSON
+{
+   "data":[
+      {"headers":[
+         "timestamp",
+         "P1",
+         "P2",
+         "humidity",
+         "pressure",
+         "temperature"
+         ]
+      },
+      {"results":[
+         [],
+         [],
+         [],
+         [],
+         ]
+      }
+    ],
+}
+```
+## Missing Data
