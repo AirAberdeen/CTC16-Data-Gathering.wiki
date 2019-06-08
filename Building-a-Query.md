@@ -65,18 +65,18 @@ If you want data to be smoothed (averaged) over time add an **smoothing** window
 _Averages are currently calculated as a simple rolling mean. This means you will still get the same number of samples, just smoothed._
 
 
-If you want readings spaced at a give time period use **space** (minutes)
+If you want **samples** spaced at a give time period (minutes) use:
 
-`server_address/api/v2/?location_id=___&start_time=___&end_time=___&smoothing=____&space=___`
+`server_address/api/v2/?location_id=___&start_time=___&end_time=___&smoothing=____&samples=___`
 
-`server_address/api/v2/?lat=___&lon=___&start_time=___&end_time=___&smoothing=____&space=___`
+`server_address/api/v2/?lat=___&lon=___&start_time=___&end_time=___&smoothing=____&samples=___`
 
-`server_address/api/v2/?lat=___&lon=___&start_time___&end_time=___&radius=____&smoothing=____&space=___`
+`server_address/api/v2/?lat=___&lon=___&start_time___&end_time=___&radius=____&smoothing=____&samples=___`
 
-_If **space** is specified without a **smoothing**  then it is assumed to equal space_
+_If **samples** is specified without a **smoothing**  then it is assumed to equal samples
 
-`server_address/api/v2/?location_id=___&start_time=___&end_time=___&space=10` => `server_address/api/v2/?location_id=___&start_time=___&end_time=___&smoothing=10&space=10`
+`server_address/api/v2/?location_id=___&start_time=___&end_time=___&samples=10` => `server_address/api/v2/?location_id=___&start_time=___&end_time=___&smoothing=10&samples=10`
 
-_If **space** is specified without **start_time** or **end_time** then it is ignored_
+_If **samples** is specified without **start_time** or **end_time** then it is ignored_
 
-`server_address/api/v2/?location_id=___&smoothing=____&space=___` => `server_address/api/v2/?location_id=___&smoothing=____`
+`server_address/api/v2/?location_id=___&smoothing=____&samples=___` => `server_address/api/v2/?location_id=___&smoothing=____`
