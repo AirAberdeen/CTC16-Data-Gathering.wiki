@@ -19,6 +19,7 @@ This is a sense check of the query received by the server.
       "location_id":,
       "lat":,
       "lon":,
+      "radius":,
       "start_time":,
       "end_time":,
       "period":,
