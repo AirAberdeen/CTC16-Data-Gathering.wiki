@@ -4,7 +4,7 @@ All queries will be responded to in the same format as follows:
 {
    "query":{},
    "errors":[],
-   "info":{},
+   "info":[],
    "data":{}
 }
 ```
