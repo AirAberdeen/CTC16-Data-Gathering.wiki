@@ -24,7 +24,7 @@ If you want average values for all sensors within a **radius** (in meters) aroun
 
 _Averages are currently calculated as a simple mean of all sensors within the radius over a minute, unless another time period is given. In future this is likely to be improved._
 
-_If **location_id** is given then the lat/lon of that sensor is used instead_
+_If **location_id** is given then the lat/lon of that sensor is used as the center of the radius instead_
 
 `server_address/api/v2/?location_id=___&radius=___`
 
