@@ -1,5 +1,7 @@
 # API v2
 
+http://35.232.37.2/api/v2/data?lat=56.964&lon=-2.212&start_time=2019-05-05T10:00:00&end_time=2019-05-25T11:00:00
+
 ## Building a Query
 
 ### Live data
