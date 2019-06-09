@@ -97,8 +97,8 @@ Results are listed in order most recent first (at top).
 
 ```JSON
 {
-   "data":[
-      {"headers":[
+   "data":{
+      "headers":[
          "timestamp",
          "P1",
          "P2",
@@ -106,15 +106,14 @@ Results are listed in order most recent first (at top).
          "pressure",
          "temperature"
          ]
-      },
-      {"results":[
+      ,
+      "results":[
          [],
          [],
          [],
          [],
-         ]
-      }
-    ]
+         ] 
+    }
 }
 ```
 ## Missing Data
