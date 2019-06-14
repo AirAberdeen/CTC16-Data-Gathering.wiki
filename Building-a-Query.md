@@ -4,6 +4,11 @@ Example query:
 
 `http://35.232.37.2/api/v2/data?lat=56.964&lon=-2.212&start_time=2019-05-05T10:00:00&end_time=2019-05-25T11:00:00`
 
+_This API is a work in progress._
+* _Currently data can only be requested up to 48hrs behind the current time._
+* _Data is not currently able to be averaged across time or geographic location._
+* _ok, ok, i'm working on it_ 👍
+
 ## Building a Query
 
 ### Live data
