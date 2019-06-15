@@ -29,7 +29,7 @@ If you want average values for all sensors within a **radius** (in meters) aroun
 
 `server_address/api/v2/data?lat=___&lon=___&radius=___`
 
-_Averages are currently calculated as a simple mean of all sensors within the radius over a minute, unless another time period is given. In future this is likely to be improved._
+_Averages are currently calculated as a simple mean of all sensors within the radius over 5 minutes, unless another smoothing period is given. In future this is likely to be improved._
 
 _If **location_id** is given then the lat/lon of that sensor is used as the center of the radius instead_
 
@@ -69,4 +69,4 @@ If you want data to be smoothed (averaged) over time add an **smoothing** window
 
 `server_address/api/v2/data?lat=___&lon=___&start_time=___&end_time=___&radius=____&smoothing=____`
 
-_Averages are currently calculated as a simple rolling mean. This means you will still get the same number of samples, just smoothed._
+_When you specify a smoothing period that also implies the spacing between data results in time. So smoothing=5 (5minutes) will result in data being averaged over a 5min period and returned at 5min periods. Currently this is a avery simple average not accounting for distance between sensors, quality of sensors, wind direction, humidity._
