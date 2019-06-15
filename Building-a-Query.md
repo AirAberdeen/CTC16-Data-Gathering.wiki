@@ -6,8 +6,6 @@ Example query:
 
 _This API is a work in progress._
 * _Currently data can only be requested up to 48hrs behind the current time._
-* _Data is not currently able to be averaged across time or geographic location._
-* _ok, ok, i'm working on it_ 👍
 
 ## Building a Query
 
