@@ -72,20 +72,3 @@ If you want data to be smoothed (averaged) over time add an **smoothing** window
 `server_address/api/v2/data?lat=___&lon=___&start_time=___&end_time=___&radius=____&smoothing=____`
 
 _Averages are currently calculated as a simple rolling mean. This means you will still get the same number of samples, just smoothed._
-
-
-If you want **samples** spaced at a give time period (minutes) use:
-
-`server_address/api/v2/data?location_id=___&start_time=___&end_time=___&smoothing=____&samples=___`
-
-`server_address/api/v2/data?lat=___&lon=___&start_time=___&end_time=___&smoothing=____&samples=___`
-
-`server_address/api/v2/data?lat=___&lon=___&start_time___&end_time=___&radius=____&smoothing=____&samples=___`
-
-_If **samples** is specified without a specified **smoothing** then it is assumed to equal the sample period_
-
-`server_address/api/v2/data?location_id=___&start_time=___&end_time=___&samples=10` => `server_address/api/v2/data?location_id=___&start_time=___&end_time=___&smoothing=10&samples=10`
-
-_If **samples** is specified without **start_time** or **end_time** then it is ignored_
-
-`server_address/api/v2/data?location_id=___&smoothing=____&samples=___` => `server_address/api/v2/data?location_id=___&smoothing=____`
