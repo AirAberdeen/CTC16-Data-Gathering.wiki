@@ -2,7 +2,7 @@ Welcome to the CTC16-Data-Gathering wiki!
 
 This project pulls data from Luftdaten to a server. 
 
-**(SERVER NOT CURRENTLY RUNNING, plan to move to AWS service)** _The server can be found here `api.aberdeenspaceport.com/api/v2/data?` which redirects to `http://35.232.37.2` which is a GoogleCloud server that was spun up last night._
+The server can be found here `api.aberdeenspaceport.com/api/v2/data?` which redirects to the server.
 
 **Aberdeen Spaceport are proud to support AirAberdeen**
 
